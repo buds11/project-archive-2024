@@ -18,7 +18,7 @@
 | **Posisi**         | GIS Support                                                                |
 | **Lokasi**         | Kota Jakarta Selatan, Jakarta                                                     |
 | **Pemberi Kerja**  | Kementerian Investasi dan Hilirisasi/BKPM |
-| **Uraian Tugas**   | - Mengumpulkan, mengidentifikasi, dan menginventarisasi semua data spasial yang relevan (peta RTRW, penggunaan lahan, administrasi, infrastruktur) dari berbagai sumber.<br>- Melakukan analisis spasial sesuai arahan tim analis utama, seperti analisis buffer terhadap infrastruktur utama, analisis ketersediaan lahan kosong, dan analisis kesesuaian lokasi berdasarkan kriteria investasi.<br>- Membantu dalam menghitung parameter spasial, seperti luasan area, jarak ke fasilitas, dan aksesibilitas.<br>-Membuat peta-peta tematik yang jelas, informatif, dan menarik secara visual untuk disertakan dalam laporan, presentasi, dan materi promosi investasi. |
+| **Uraian Tugas**   | - Mengumpulkan, mengidentifikasi, dan menginventarisasi semua data spasial yang relevan (peta RTRW, penggunaan lahan, administrasi, infrastruktur) dari berbagai sumber.<br>- Melakukan analisis spasial sesuai arahan tim analis utama, seperti analisis buffer terhadap infrastruktur utama, analisis ketersediaan lahan kosong, dan analisis kesesuaian lokasi berdasarkan kriteria investasi.<br>- Membantu dalam menghitung parameter spasial, seperti luasan area, jarak ke fasilitas, dan aksesibilitas.<br>- Membuat peta-peta tematik yang jelas, informatif, dan menarik secara visual untuk disertakan dalam laporan, presentasi, dan materi promosi investasi. |
 
 ### 🏢 Pendataan Rumah Sewa Milik Masyarakat Di Kota Tasikmalaya
 
@@ -29,7 +29,7 @@
 | **Posisi**         | Team Leader                                                                |
 | **Lokasi**         | Kota Tasikmalaya, Provinsi Jawa Barat                                                     |
 | **Pemberi Kerja**  | Dinas Perumahan Rakyat, Kawasan Permukiman dan Pertanahan Kota Tangerang Selatan |
-| **Uraian Tugas**   | - Merancang metodologi dan kerangka kerja (workflow) untuk pendataan, mulai dari identifikasi target hingga pelaporan.<br>- Menyusun instrumen survei (formulir digital/kertas) yang efektif untuk mengumpulkan data kunci (lokasi, kondisi fisik, harga sewa, dll).<br>- Memimpin, membimbing, dan mengawasi kinerja tim survei lapangan untuk memastikan pemahaman yang seragam terhadap metode dan target.<br>- Merumuskan penyusunan laporan akhir, analisis temuan di lapangan, dan presentasi hasil proyek kepada pemberi kerja|
+| **Uraian Tugas**   | - Merancang metodologi dan kerangka kerja (workflow) untuk pendataan, mulai dari identifikasi target hingga pelaporan.<br>- Menyusun instrumen survei (formulir digital/kertas) yang efektif untuk mengumpulkan data kunci (lokasi, kondisi fisik, harga sewa, dll).<br>- Memimpin, mengarahkan, dan mengawasi kinerja tim survei lapangan untuk memastikan pemahaman yang seragam terhadap metode dan target.<br>- Merumuskan penyusunan laporan akhir, analisis temuan di lapangan, dan presentasi hasil proyek kepada pemberi kerja|
 
 ### 🏢 Identifikasi Perumahan Di Lokasi Rawan Bencana
 
@@ -40,4 +40,4 @@
 | **Posisi**         | Team Leader                                                                |
 | **Lokasi**         | Kota Tangerang Selatan, Provinsi Banten                                                     |
 | **Pemberi Kerja**  | Dinas Perumahan Rakyat, Kawasan Permukiman dan Pertanahan Kota Tangerang Selatan |
-| **Uraian Tugas**   | - Merancang metodologi dan kerangka kerja (workflow) untuk pendataan, mulai dari identifikasi target hingga pelaporan.<br>- Menyusun instrumen survei (formulir digital/kertas) yang efektif untuk mengumpulkan data kunci (lokasi, kondisi fisik, harga sewa, dll).<br>- Memimpin, membimbing, dan mengawasi kinerja tim survei lapangan untuk memastikan pemahaman yang seragam terhadap metode dan target.<br>- Merumuskan penyusunan laporan akhir, analisis temuan di lapangan, dan presentasi hasil proyek kepada pemberi kerja|
+| **Uraian Tugas**   | - Merancang metodologi dan kerangka kerja (workflow) untuk pendataan, mulai dari identifikasi target hingga pelaporan.<br>- Menyusun instrumen survei (formulir digital/kertas) yang efektif untuk mengumpulkan data kunci (lokasi, kondisi fisik, harga sewa, dll).<br>- Memimpin, mengarahkan, dan mengawasi kinerja tim survei lapangan untuk memastikan pemahaman yang seragam terhadap metode dan target.<br>- Merumuskan penyusunan laporan akhir, analisis temuan di lapangan, dan presentasi hasil proyek kepada pemberi kerja|
